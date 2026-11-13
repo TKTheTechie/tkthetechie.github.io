@@ -1,0 +1,1 @@
+My ESP32 & AWS bill proved it: The AI Factory's real muscle is at the edge. Stop shipping raw data to the cloud for AI; use an event broker to build a *distributed, sovereign* intelligence fabric. Costs plummet 60x. Full breakdown: https://tkthetechie.io/blog/the-ai-factorys-invisible-edge-my-esp32-nvidia-and-the-aws-bill-that-proved-distributed-sovereignty
