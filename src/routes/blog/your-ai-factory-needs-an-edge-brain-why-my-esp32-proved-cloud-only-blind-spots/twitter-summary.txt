@@ -1,0 +1,1 @@
+Your cloud-only AI factory has a massive blind spot. Why my ESP32 demo and real AWS cost models prove you need an event broker at the edge: https://tkthetechie.io/blog/your-ai-factory-needs-an-edge-brain-why-my-esp32-proved-cloud-only-blind-spots
