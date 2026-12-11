@@ -1,0 +1,1 @@
+Coding agents made writing code instant, but they can't save you from bad architecture. Why AI leverage raises the premium on senior judgment: https://tkthetechie.io/blog/your-coding-agent-can-write-the-code-but-it-cant-save-you-from-bad-system-design
