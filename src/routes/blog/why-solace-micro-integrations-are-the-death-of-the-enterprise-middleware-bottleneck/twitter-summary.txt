@@ -1,0 +1,1 @@
+If your teams are still filing tickets to connect enterprise systems to your event mesh, your architecture is stuck in 2010. Why Micro Integrations are finally killing the middleware bottleneck: https://tkthetechie.io/blog/why-solace-micro-integrations-are-the-death-of-the-enterprise-middleware-bottleneck
