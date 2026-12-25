@@ -1,0 +1,1 @@
+Regulated-industry vets have seen this movie before: the EU AI Act didn't break AI with capability limits, it exposed your lack of auditability. Why your agentic AI stack needs an event mesh before compliance knocks: https://tkthetechie.io/blog/why-the-eu-ai-act-just-made-event-driven-architecture-non-negotiable
